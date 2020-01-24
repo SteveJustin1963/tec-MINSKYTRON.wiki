@@ -1,4 +1,4 @@
-Welcome to the tec-Minskytron wiki!
+Welcome to the tec-MINSKYTRON wiki!
 
 ## Title
 
